@@ -1,0 +1,480 @@
+{
+  "value": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "createdDateTime": "2026-06-15T09:00:00Z",
+      "userPrincipalName": "alice@example.com",
+      "userDisplayName": "alice",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "192.0.2.10",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "createdDateTime": "2026-06-15T09:05:00Z",
+      "userPrincipalName": "bob@example.com",
+      "userDisplayName": "bob",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "192.0.2.11",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "createdDateTime": "2026-06-15T09:07:00Z",
+      "userPrincipalName": "carol@example.com",
+      "userDisplayName": "carol",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "192.0.2.12",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "createdDateTime": "2026-06-15T09:15:00Z",
+      "userPrincipalName": "dave@example.com",
+      "userDisplayName": "dave",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "198.51.100.20",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "createdDateTime": "2026-06-15T09:16:00Z",
+      "userPrincipalName": "dave@example.com",
+      "userDisplayName": "dave",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "198.51.100.20",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "createdDateTime": "2026-06-15T09:16:30Z",
+      "userPrincipalName": "dave@example.com",
+      "userDisplayName": "dave",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "198.51.100.20",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "createdDateTime": "2026-06-15T09:20:00Z",
+      "userPrincipalName": "alice@example.com",
+      "userDisplayName": "alice",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "192.0.2.10",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "createdDateTime": "2026-06-15T09:25:00Z",
+      "userPrincipalName": "bob@example.com",
+      "userDisplayName": "bob",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "192.0.2.11",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "createdDateTime": "2026-06-15T11:00:00Z",
+      "userPrincipalName": "user11@example.com",
+      "userDisplayName": "user11",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "198.51.100.30",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "createdDateTime": "2026-06-15T11:02:00Z",
+      "userPrincipalName": "user12@example.com",
+      "userDisplayName": "user12",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "198.51.100.30",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "createdDateTime": "2026-06-15T11:04:00Z",
+      "userPrincipalName": "user13@example.com",
+      "userDisplayName": "user13",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "198.51.100.30",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "createdDateTime": "2026-06-15T12:00:00Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "createdDateTime": "2026-06-15T12:00:30Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "createdDateTime": "2026-06-15T12:01:00Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000015",
+      "createdDateTime": "2026-06-15T12:01:30Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000016",
+      "createdDateTime": "2026-06-15T12:02:00Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "createdDateTime": "2026-06-15T12:02:30Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "createdDateTime": "2026-06-15T12:03:00Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000019",
+      "createdDateTime": "2026-06-15T12:03:30Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000020",
+      "createdDateTime": "2026-06-15T12:04:00Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000021",
+      "createdDateTime": "2026-06-15T12:04:30Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000022",
+      "createdDateTime": "2026-06-15T12:05:00Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000023",
+      "createdDateTime": "2026-06-15T12:05:30Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.50",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000024",
+      "createdDateTime": "2026-06-15T14:00:00Z",
+      "userPrincipalName": "user01@example.com",
+      "userDisplayName": "user01",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000025",
+      "createdDateTime": "2026-06-15T14:01:00Z",
+      "userPrincipalName": "user02@example.com",
+      "userDisplayName": "user02",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000026",
+      "createdDateTime": "2026-06-15T14:02:00Z",
+      "userPrincipalName": "user03@example.com",
+      "userDisplayName": "user03",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000027",
+      "createdDateTime": "2026-06-15T14:03:00Z",
+      "userPrincipalName": "user04@example.com",
+      "userDisplayName": "user04",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000028",
+      "createdDateTime": "2026-06-15T14:04:00Z",
+      "userPrincipalName": "user05@example.com",
+      "userDisplayName": "user05",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000029",
+      "createdDateTime": "2026-06-15T14:05:00Z",
+      "userPrincipalName": "user06@example.com",
+      "userDisplayName": "user06",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000030",
+      "createdDateTime": "2026-06-15T14:06:00Z",
+      "userPrincipalName": "user07@example.com",
+      "userDisplayName": "user07",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000031",
+      "createdDateTime": "2026-06-15T14:07:00Z",
+      "userPrincipalName": "user08@example.com",
+      "userDisplayName": "user08",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000032",
+      "createdDateTime": "2026-06-15T14:08:00Z",
+      "userPrincipalName": "user03@example.com",
+      "userDisplayName": "user03",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": false,
+      "status": {
+        "errorCode": 50126,
+        "failureReason": "Error validating credentials due to invalid username or password."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000033",
+      "createdDateTime": "2026-06-15T14:15:00Z",
+      "userPrincipalName": "user05@example.com",
+      "userDisplayName": "user05",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "203.0.113.80",
+      "clientAppUsed": "Other clients",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000034",
+      "createdDateTime": "2026-06-15T18:00:00Z",
+      "userPrincipalName": "user05@example.com",
+      "userDisplayName": "user05",
+      "appDisplayName": "Example Cloud App",
+      "ipAddress": "192.0.2.10",
+      "clientAppUsed": "Browser",
+      "isInteractive": true,
+      "status": {
+        "errorCode": 0,
+        "failureReason": null
+      }
+    }
+  ]
+}

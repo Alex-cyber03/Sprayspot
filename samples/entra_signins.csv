@@ -1,0 +1,35 @@
+createdDateTime,userPrincipalName,userDisplayName,appDisplayName,ipAddress,clientAppUsed,isInteractive,status.errorCode,status.failureReason
+2026-06-15T09:00:00Z,alice@example.com,alice,Example Cloud App,192.0.2.10,Browser,true,0,
+2026-06-15T09:05:00Z,bob@example.com,bob,Example Cloud App,192.0.2.11,Browser,true,0,
+2026-06-15T09:07:00Z,carol@example.com,carol,Example Cloud App,192.0.2.12,Browser,true,0,
+2026-06-15T09:15:00Z,dave@example.com,dave,Example Cloud App,198.51.100.20,Browser,true,0,
+2026-06-15T09:16:00Z,dave@example.com,dave,Example Cloud App,198.51.100.20,Browser,true,50126,Error validating credentials due to invalid username or password.
+2026-06-15T09:16:30Z,dave@example.com,dave,Example Cloud App,198.51.100.20,Browser,true,0,
+2026-06-15T09:20:00Z,alice@example.com,alice,Example Cloud App,192.0.2.10,Browser,true,0,
+2026-06-15T09:25:00Z,bob@example.com,bob,Example Cloud App,192.0.2.11,Browser,true,0,
+2026-06-15T11:00:00Z,user11@example.com,user11,Example Cloud App,198.51.100.30,Browser,true,50126,Error validating credentials due to invalid username or password.
+2026-06-15T11:02:00Z,user12@example.com,user12,Example Cloud App,198.51.100.30,Browser,true,50126,Error validating credentials due to invalid username or password.
+2026-06-15T11:04:00Z,user13@example.com,user13,Example Cloud App,198.51.100.30,Browser,true,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:00:00Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:00:30Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:01:00Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:01:30Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:02:00Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:02:30Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:03:00Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:03:30Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:04:00Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:04:30Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:05:00Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T12:05:30Z,user01@example.com,user01,Example Cloud App,203.0.113.50,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:00:00Z,user01@example.com,user01,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:01:00Z,user02@example.com,user02,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:02:00Z,user03@example.com,user03,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:03:00Z,user04@example.com,user04,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:04:00Z,user05@example.com,user05,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:05:00Z,user06@example.com,user06,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:06:00Z,user07@example.com,user07,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:07:00Z,user08@example.com,user08,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:08:00Z,user03@example.com,user03,Example Cloud App,203.0.113.80,Other clients,false,50126,Error validating credentials due to invalid username or password.
+2026-06-15T14:15:00Z,user05@example.com,user05,Example Cloud App,203.0.113.80,Other clients,true,0,
+2026-06-15T18:00:00Z,user05@example.com,user05,Example Cloud App,192.0.2.10,Browser,true,0,
