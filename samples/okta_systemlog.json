@@ -1,0 +1,872 @@
+[
+  {
+    "uuid": "00000000-0000-4000-8000-000000000001",
+    "published": "2026-06-15T09:00:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000001",
+      "type": "User",
+      "alternateId": "alice@example.com",
+      "displayName": "alice"
+    },
+    "client": {
+      "ipAddress": "192.0.2.40",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000002",
+    "published": "2026-06-15T09:05:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000002",
+      "type": "User",
+      "alternateId": "bob@example.com",
+      "displayName": "bob"
+    },
+    "client": {
+      "ipAddress": "192.0.2.41",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000003",
+    "published": "2026-06-15T09:10:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000003",
+      "type": "User",
+      "alternateId": "carol@example.com",
+      "displayName": "carol"
+    },
+    "client": {
+      "ipAddress": "192.0.2.42",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000004",
+    "published": "2026-06-15T09:15:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000004",
+      "type": "User",
+      "alternateId": "dave@example.com",
+      "displayName": "dave"
+    },
+    "client": {
+      "ipAddress": "198.51.100.40",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000005",
+    "published": "2026-06-15T09:16:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000005",
+      "type": "User",
+      "alternateId": "dave@example.com",
+      "displayName": "dave"
+    },
+    "client": {
+      "ipAddress": "198.51.100.40",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000006",
+    "published": "2026-06-15T09:16:40.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000006",
+      "type": "User",
+      "alternateId": "dave@example.com",
+      "displayName": "dave"
+    },
+    "client": {
+      "ipAddress": "198.51.100.40",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000007",
+    "published": "2026-06-15T09:30:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000007",
+      "type": "User",
+      "alternateId": "alice@example.com",
+      "displayName": "alice"
+    },
+    "client": {
+      "ipAddress": "192.0.2.40",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000008",
+    "published": "2026-06-15T11:00:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000008",
+      "type": "User",
+      "alternateId": "user31@example.com",
+      "displayName": "user31"
+    },
+    "client": {
+      "ipAddress": "198.51.100.70",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000009",
+    "published": "2026-06-15T11:01:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000009",
+      "type": "User",
+      "alternateId": "user32@example.com",
+      "displayName": "user32"
+    },
+    "client": {
+      "ipAddress": "198.51.100.70",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000010",
+    "published": "2026-06-15T11:02:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000010",
+      "type": "User",
+      "alternateId": "user33@example.com",
+      "displayName": "user33"
+    },
+    "client": {
+      "ipAddress": "198.51.100.70",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000011",
+    "published": "2026-06-15T11:03:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000011",
+      "type": "User",
+      "alternateId": "user34@example.com",
+      "displayName": "user34"
+    },
+    "client": {
+      "ipAddress": "198.51.100.70",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000012",
+    "published": "2026-06-15T15:00:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000012",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000013",
+    "published": "2026-06-15T15:00:30.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000013",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000014",
+    "published": "2026-06-15T15:01:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000014",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000015",
+    "published": "2026-06-15T15:01:30.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000015",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000016",
+    "published": "2026-06-15T15:02:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000016",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000017",
+    "published": "2026-06-15T15:02:30.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000017",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000018",
+    "published": "2026-06-15T15:03:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000018",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000019",
+    "published": "2026-06-15T15:03:30.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000019",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000020",
+    "published": "2026-06-15T15:04:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000020",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000021",
+    "published": "2026-06-15T15:04:30.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000021",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.60",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000022",
+    "published": "2026-06-15T16:00:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000022",
+      "type": "User",
+      "alternateId": "user21@example.com",
+      "displayName": "user21"
+    },
+    "client": {
+      "ipAddress": "203.0.113.90",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000023",
+    "published": "2026-06-15T16:01:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000023",
+      "type": "User",
+      "alternateId": "user22@example.com",
+      "displayName": "user22"
+    },
+    "client": {
+      "ipAddress": "203.0.113.90",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000024",
+    "published": "2026-06-15T16:02:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000024",
+      "type": "User",
+      "alternateId": "user23@example.com",
+      "displayName": "user23"
+    },
+    "client": {
+      "ipAddress": "203.0.113.90",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000025",
+    "published": "2026-06-15T16:03:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000025",
+      "type": "User",
+      "alternateId": "user24@example.com",
+      "displayName": "user24"
+    },
+    "client": {
+      "ipAddress": "203.0.113.90",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000026",
+    "published": "2026-06-15T16:04:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000026",
+      "type": "User",
+      "alternateId": "user25@example.com",
+      "displayName": "user25"
+    },
+    "client": {
+      "ipAddress": "203.0.113.90",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000027",
+    "published": "2026-06-15T16:05:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "WARN",
+    "outcome": {
+      "result": "FAILURE",
+      "reason": "INVALID_CREDENTIALS"
+    },
+    "actor": {
+      "id": "00u00000000000000027",
+      "type": "User",
+      "alternateId": "user26@example.com",
+      "displayName": "user26"
+    },
+    "client": {
+      "ipAddress": "203.0.113.90",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000028",
+    "published": "2026-06-15T16:20:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000028",
+      "type": "User",
+      "alternateId": "user24@example.com",
+      "displayName": "user24"
+    },
+    "client": {
+      "ipAddress": "203.0.113.90",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000029",
+    "published": "2026-06-15T19:00:00.000Z",
+    "eventType": "user.session.start",
+    "displayMessage": "User login to Okta",
+    "severity": "INFO",
+    "outcome": {
+      "result": "SUCCESS",
+      "reason": null
+    },
+    "actor": {
+      "id": "00u00000000000000029",
+      "type": "User",
+      "alternateId": "user24@example.com",
+      "displayName": "user24"
+    },
+    "client": {
+      "ipAddress": "192.0.2.40",
+      "device": "Computer",
+      "userAgent": {
+        "rawUserAgent": "Mozilla/5.0",
+        "browser": "CHROME",
+        "os": "Linux"
+      }
+    },
+    "authenticationContext": {
+      "authenticationStep": 0,
+      "credentialType": "PASSWORD"
+    }
+  }
+]
